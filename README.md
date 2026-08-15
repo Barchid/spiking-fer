@@ -1,3 +1,5 @@
+
+
 <div align="center">    
  
 # Spiking-Fer: Spiking Neural Network for Facial Expression Recognition With Event Cameras
@@ -54,7 +56,7 @@ For a given folder representing a video sequence, run the following command line
 v2e.py -i {{FOLDER_NAME}} -o {{OUTPUT_PARENT_FOLDER}} --overwrite --skip_video_output --unique_output_folder false --dvs_h5 {{OUTPUT_FILENAME}}.h5 --dvs_aedat2 None --dvs_text None --no_preview --dvs_exposure duration .033 --input_frame_rate 30 --input_slowmotion_factor 1 --slomo_model input/SuperSloMo39.ckpt --auto_timestamp_resolution true --pos_thres 0.2 --neg_thres 0.2 --sigma_thres 0.02 --cutoff_hz 0 --leak_rate_hz 0 --shot_noise_rate_hz 0 --output_width=200 --output_height=200
 ```
 
-Repeat the whole process for all video sequences in the dataset, and place them in the corresponding folder of this project (e.g. `./data/ADFESDVS/`). For each dataset, a `folds.csv` file is available to reproduce the same folds as in our paper.
+Repeat the whole process for all video sequences in the dataset, and place them in the corresponding folder of this project (e.g. `./data/ADFESDVS/`), naming each output `<subject>/<sequence>.h5` where `<sequence>` is zero-padded to three digits (e.g., `001.h5`). For each dataset, a `folds.csv` file is available to reproduce the same folds as in our paper.
 
 
 ## How to launch an experiment
@@ -83,4 +85,4 @@ The best checkpoint file will be saved in `experiments/`.
   journal={arXiv preprint arXiv:2304.10211},
   year={2023}
 }
-```   
+```
